@@ -1,4 +1,4 @@
-/* ==========================================================================
+﻿/* ==========================================================================
    Kun Zhang · Academic Personal Homepage — Instant Tab-View Logic
    ========================================================================== */
 (function () {
@@ -78,6 +78,16 @@
       switchTab(link.dataset.tabLink);
     });
   });
+
+  const brandHomeLink = document.getElementById('brandHomeLink');
+  if (brandHomeLink) {
+    brandHomeLink.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.location.href = window.location.origin === 'null'
+        ? window.location.pathname
+        : window.location.origin + window.location.pathname;
+    });
+  }
 
   window.addEventListener('hashchange', () => {
     switchTab(getTabFromHash(), { updateHash: false });

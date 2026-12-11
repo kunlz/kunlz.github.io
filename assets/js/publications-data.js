@@ -70,7 +70,7 @@ window.PUBLICATIONS = [
         "venue":  "Journal of Hydrology",
         "detail":  "677, 135775.",
         "url":  "https://doi.org/10.1016/j.jhydrol.2026.135775",
-        "pdf":  ""
+        "pdf":  "papers_PDF/Chen et al. 2026. Evaluating the performance and biases of terrestrial evapotranspiration and its partitioning over Ch.pdf"
     },
     {
         "lang":  "en",
